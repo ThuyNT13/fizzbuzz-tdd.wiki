@@ -4,6 +4,14 @@ Go to [RSpec - Getting Started](https://relishapp.com/rspec/docs/gettingstarted)
 
 Read [An Introduction to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec) to get an idea of the syntax to use. Also, utilize [RSpec Matchers](https://relishapp.com/rspec/rspec-expectations/docs/built-in-matchers).
 
+Once you have RSpec installed and your tests written, run: 
+
+```bash
+rspec code_to_test.rb
+```
+
+Start with the tests running red and work to solve it, to turn it green. 
+
 ## References
 
 * [An Introduction to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec)
