@@ -16,4 +16,4 @@ https://www.ruby-lang.org/en/documentation/installation/#homebrew
 
 ### Windows
 
-https://rubyinstaller.org
+I have not used Windows in a long time so can't personally vouch for this but the internet recommends [RubyInstaller](https://rubyinstaller.org). It's the whole package. 
