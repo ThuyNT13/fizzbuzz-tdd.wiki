@@ -18,7 +18,7 @@ source "https://rubygems.org"
 gem "rspec"
 ```
 
-Run this code to fetch the rspec gems and resolve dependencies:
+Run this code from the command line to fetch the rspec gems and resolve dependencies:
 
 ```bash
 bundle install
