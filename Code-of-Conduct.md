@@ -1,4 +1,4 @@
-# Rules of Conduct
+# Rules
 
 1. There are no stupid questions
 1. There are no stupid answers
