@@ -31,7 +31,7 @@ Note that this adds a file called `Gemfile.lock`. You will never have to touch t
 Now you should be able to run tests from the command line like so:
 
 ```bash
-rspec code_to_test.rb
+rspec
 ```
 
 We will learn how to write tests and start with the tests running **red** and work to solve it and turn it **green**.
