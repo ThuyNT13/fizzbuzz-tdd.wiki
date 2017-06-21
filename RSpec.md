@@ -24,13 +24,17 @@ Run this code to fetch the rspec gems and resolve dependencies:
 bundle install
 ```
 
-Now you should be able to run your test: 
+Note that this adds a file called `Gemfile.lock`. You will never have to touch this code so ignore it. 
+
+---
+
+Now you should be able to run tests from the command line like so:
 
 ```bash
 rspec code_to_test.rb
 ```
 
-Start with the tests running **red** and work to solve it and turn it **green**.
+We will learn how to write tests and start with the tests running **red** and work to solve it and turn it **green**.
 
 ## References
 
