@@ -44,4 +44,4 @@ We will learn how to write tests and start with the tests running **red** and wo
 
 * [RSpec Matchers](https://relishapp.com/rspec/rspec-expectations/docs/built-in-matchers) - important to understand how to use *matchers* in order to write specs. 
 
-* [Better Specs](http://www.betterspecs.org) - Best ractices for writing specs
+* [Better Specs](http://www.betterspecs.org) - Best practices for writing specs
