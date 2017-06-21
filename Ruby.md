@@ -1,4 +1,4 @@
-First off, check to see if you already have Ruby installed. Depending on your operating system, you will either navigate to the [terminal](http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line) (Mac) or [command prompt](https://www.computerhope.com/issues/chusedos.htm) (Windows). 
+First off, check to see if you already have Ruby installed. Depending on your operating system, you will either navigate to the [terminal](http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line) (Mac) or [command prompt](https://www.computerhope.com/issues/chusedos.htm) (Windows) and enter this in on the **command line**. 
 
 ```bash
 ruby -v
