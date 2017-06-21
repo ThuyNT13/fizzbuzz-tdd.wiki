@@ -4,12 +4,18 @@ Go to [RSpec - Getting Started](https://relishapp.com/rspec/docs/gettingstarted)
 
 Read [An Introduction to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec) to get an idea of the syntax to use. Also, utilize [RSpec Matchers](https://relishapp.com/rspec/rspec-expectations/docs/built-in-matchers).
 
-Now you need to add a Gemfile with rspec. Add a Gemfile to your project repo called `Gemfile`. In the file add this code:
+Add a Gemfile to your project repo called `Gemfile`. In the file add this code:
 
 ```ruby
 source "https://rubygems.org"
 
 gem "rspec"
+```
+
+Run this code to fetch the rspec gems and resolve dependencies:
+
+```bash
+bundle install
 ```
 
 Now you should be able to run your test: 
