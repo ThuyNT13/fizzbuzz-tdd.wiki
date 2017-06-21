@@ -1,10 +1,16 @@
-RSpec is a testing framework written in Ruby for testing Ruby code. 
+RSpec is a testing framework written in Ruby for testing Ruby code. *Minitest* is another testing framework/library for Ruby but it's generally packaged with Rails and since we are just using basic Ruby, RSpec is good enough.
 
-Go to [RSpec - Getting Started](https://relishapp.com/rspec/docs/gettingstarted) for instructions to install RSpec 
+From the command line, check to make sure you have RSpec installed 
 
-Read [An Introduction to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec) to get an idea of the syntax to use. Also, utilize [RSpec Matchers](https://relishapp.com/rspec/rspec-expectations/docs/built-in-matchers).
+```bash
+rspec -v
+```
 
-Add a Gemfile to your project repo called `Gemfile`. In the file add this code:
+If you don't get back an RSpec version number, you will need to install RSpec. Go to [RSpec - Getting Started](https://relishapp.com/rspec/docs/gettingstarted) for installation instructions.  
+
+---
+
+After installing RSpec, add a Gemfile to your project repo called `Gemfile`. In the file add this code:
 
 ```ruby
 source "https://rubygems.org"
@@ -24,14 +30,14 @@ Now you should be able to run your test:
 rspec code_to_test.rb
 ```
 
-Start with the tests running red and work to solve it, to turn it green. 
+Start with the tests running **red** and work to solve it and turn it **green**.
 
 ## References
 
-* [An Introduction to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec)
-
 * [RSpec Documentation](https://relishapp.com/rspec)
 
-* [RSpec Matchers](https://relishapp.com/rspec/rspec-expectations/docs/built-in-matchers)
+* [An Introduction to RSpec](http://blog.teamtreehouse.com/an-introduction-to-rspec) - gives a good breakdown of RSpec syntax.
 
-* [Better Specs](http://www.betterspecs.org) - Best Practices for Writing Specs
+* [RSpec Matchers](https://relishapp.com/rspec/rspec-expectations/docs/built-in-matchers) - important to understand how to use *matchers* in order to write specs. 
+
+* [Better Specs](http://www.betterspecs.org) - Best ractices for writing specs
