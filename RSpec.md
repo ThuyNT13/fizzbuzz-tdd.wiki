@@ -10,7 +10,7 @@ If you don't get back an RSpec version number, you will need to install RSpec. G
 
 ---
 
-After installing RSpec, add a Gemfile to your project repo called `Gemfile`. In the file add this code:
+After installing RSpec, add a Gemfile to your project directory called `Gemfile`. In the file add this code:
 
 ```ruby
 source "https://rubygems.org"
@@ -18,7 +18,7 @@ source "https://rubygems.org"
 gem "rspec"
 ```
 
-Run this code from the command line to fetch the rspec gems and resolve dependencies:
+Inside the directory of your project, run this code from the command line to fetch the rspec gems and resolve dependencies:
 
 ```bash
 bundle install
