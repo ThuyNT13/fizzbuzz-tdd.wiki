@@ -1,4 +1,4 @@
-RSpec is a testing framework written in Ruby for testing Ruby code. *Minitest* is another testing framework/library for Ruby but it's generally packaged with Rails and since we are just using basic Ruby, RSpec is good enough.
+RSpec is a testing framework written in Ruby for testing Ruby code. There are other testing frameworks/libraries for Ruby, but RSpec is one of the most used and I personally find it more readable.
 
 From the command line, check to make sure you have RSpec installed 
 
